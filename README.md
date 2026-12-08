@@ -4,7 +4,9 @@ A handheld, 4-voice polyphonic synthesizer on the **STM32F407G-DISC1** (Cortex-M
 Audio comes out of the board's own **CS43L22** DAC and headphone jack, streamed over **I2S + circular DMA** at 48 kHz.
 On top of the keyboard there is an ultrasonic **theremin mode**, a 16x2 LCD status screen and an 8-LED level meter.
 
-<!-- Demo video: add link here -->
+**Demo video (1:23):** [youtu.be/MGYM2oBC88Y](https://youtu.be/MGYM2oBC88Y)
+
+[![PocketSynth demo video](https://img.youtube.com/vi/MGYM2oBC88Y/hqdefault.jpg)](https://youtu.be/MGYM2oBC88Y)
 <!-- Photo: add docs/pocketsynth.jpg here -->
 
 ## Features
